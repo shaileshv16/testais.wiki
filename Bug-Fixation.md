@@ -1,3 +1,12 @@
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
+
+
 ::: mermaid
  graph TD;
  ST[Support Tech] -->|Bug Intimation| BI([Bug Intimation]);
