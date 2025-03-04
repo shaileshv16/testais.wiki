@@ -1,4 +1,4 @@
-::: mermaid
+
  graph TD;
  IFB([Information from BDM]) --> MRK[Marketing];
 C([Call from customer])-->MRK;
@@ -18,4 +18,3 @@ FIN-->CAS([Create cust mast in<br> accounting software]);
 CAS-->USF([Update these details in<br> Smart fin core]);
 USF-->SLB([Set a link in ACSPLM: Buyer or <br> end user master]);
 SLB-->R([Recovery Status]); 
-:::
